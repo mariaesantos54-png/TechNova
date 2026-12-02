@@ -1,0 +1,691 @@
+/* 1. VARIÁVEIS E RESET */
+:root {
+    --azul: #3a8ebe;
+    --azul-escuro: #3a8ebe;
+    --navy: #3a8ebe;
+    --texto: #334155;
+    --cinza: #64748b;
+    --fundo: #ffffff;
+    --fundo-alt: #f8fafc;
+    --borda: #e2e8f0;
+    --raio: 8px;
+    --sombra: 0 4px 6px -1px rgba(0, 0, 0, 0.08);
+    --max: 1140px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: system-ui, -apple-system, sans-serif;
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+iframe {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: var(--azul);
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+a:hover {
+    color: var(--azul-escuro);
+}
+
+h1,
+h2,
+h3,
+h4 {
+    color: var(--navy);
+    line-height: 1.25;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 0.75rem;
+}
+
+/* Acessibilidade */
+body>a[href="#conteudo"] {
+    position: absolute;
+    top: -100px;
+    left: 16px;
+    z-index: 1000;
+    background: var(--azul);
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: var(--raio);
+    font-weight: 600;
+}
+
+body>a[href="#conteudo"]:focus {
+    top: 16px;
+}
+
+/* 2. CABEÇALHO E RODAPÉ (ESTILOS COMPARTILHADOS) */
+body>header,
+footer {
+    background: var(--navy);
+    color: #cbd5e1;
+    padding: 1rem 5%;
+}
+
+body>header>a,
+footer>a:first-child {
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+body>header nav ul,
+footer nav ul,
+.redes-sociais ul,
+.filtros-blog nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.25rem;
+    flex-wrap: wrap;
+}
+
+body>header nav a,
+footer a {
+    color: #cbd5e1;
+}
+
+body>header nav a:hover,
+footer a:hover {
+    color: #fff;
+}
+
+body>header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.carrossel {
+    position: relative;
+    max-width: 700px;
+    margin: 40px auto;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+
+.slides {
+    display: flex;
+    transition: transform 0.4s ease;
+}
+
+.slides img {
+    width: 100%;
+    flex-shrink: 0;
+    object-fit: cover;
+    display: block;
+}
+
+.btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    border: none;
+    padding: 10px 14px;
+    cursor: pointer;
+}
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+
+
+/* 3. SEÇÕES E GRIDS RESPONSIVOS */
+main section {
+    padding: 4.5rem 5%;
+}
+
+main section:nth-child(even) {
+    background: var(--fundo-alt);
+}
+
+main section> :is(header, div, table, aside) {
+    max-width: var(--max);
+    margin-inline: auto;
+}
+
+.galeria-destaques,
+.pilares,
+.equipe-especialistas,
+.lista-servicos,
+.lista-artigos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+/* Cards Padronizados */
+.pilares>div,
+.equipe-especialistas article,
+.lista-servicos article,
+.lista-artigos article,
+form fieldset,
+#contato aside {
+    background: var(--fundo);
+    border: 1px solid var(--borda);
+    border-radius: var(--raio);
+    box-shadow: var(--sombra);
+}
+
+/* 4. HERO */
+.hero {
+    background: linear-gradient(135deg, var(--navy), #1e293b);
+    color: #f8fafc;
+    padding-block: 5rem;
+}
+
+.hero h1 {
+    color: #fff;
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: 1rem;
+    max-width: 750px;
+}
+
+.hero>div:first-child p {
+    color: #cbd5e1;
+    font-size: 1.15rem;
+    max-width: 650px;
+    margin-bottom: 2rem;
+}
+
+.hero>div:first-child a {
+    display: inline-block;
+    padding: 0.85rem 1.75rem;
+    border-radius: var(--raio);
+    font-weight: 600;
+    margin: 0 1rem 1rem 0;
+    color: #fff;
+}
+
+.hero>div:first-child a:first-of-type {
+    background: var(--azul);
+}
+
+.hero>div:first-child a:last-of-type {
+    border: 1px solid #475569;
+}
+
+
+.cards-container {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 40px; /* Cria o espaço abaixo dos cartões */
+}
+
+
+.imagem-equipe {
+  margin-top: 40px; /* Cria o espaço acima da imagem */
+}
+
+
+/* 5. SOBRE & SERVIÇOS */
+#sobre>img {
+    width: 100%;
+    max-width: var(--max);
+    max-height: 360px;
+    object-fit: cover;
+    border-radius: var(--raio);
+    margin: 0 auto 2rem;
+}
+
+.pilares>div {
+    padding: 1.5rem;
+    border-left: 4px solid var(--azul);
+}
+
+.equipe-especialistas>h3 {
+    grid-column: 1 / -1;
+    font-size: 1.5rem;
+}
+
+.equipe-especialistas article {
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.equipe-especialistas img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 1rem;
+}
+
+.lista-servicos article {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+/* Tabela */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--fundo);
+    margin-top: 3rem;
+    border-radius: var(--raio);
+    overflow: hidden;
+    box-shadow: var(--sombra);
+}
+
+caption {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 1rem;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 1rem;
+    text-align: left;
+    border: 1px solid var(--borda);
+}
+
+thead th {
+    background: var(--navy);
+    color: #fff;
+}
+
+tbody th {
+    background: var(--fundo-alt);
+}
+
+tfoot {
+    background: #eff6ff;
+    font-weight: 700;
+}
+
+/* 6. BLOG */
+#blog>header,
+.filtros-blog {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.filtros-blog {
+    background: var(--fundo);
+    padding: 1rem;
+    border: 1px solid var(--borda);
+    border-radius: var(--raio);
+}
+
+.filtros-blog input {
+    padding: 0.6rem 1rem;
+    border: 1px solid var(--borda);
+    border-radius: var(--raio);
+    min-width: 240px;
+}
+
+.filtros-blog nav a {
+    background: var(--fundo-alt);
+    padding: 0.4rem 0.9rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    border: 1px solid var(--borda);
+}
+
+.filtros-blog nav a:hover {
+    background: var(--azul);
+    color: #fff;
+}
+
+.lista-artigos article {
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.lista-artigos img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.lista-artigos article> :not(img) {
+    padding-inline: 1.5rem;
+}
+
+.lista-artigos article>div {
+    margin-top: 1.25rem;
+    font-size: 0.85rem;
+    color: var(--cinza);
+}
+
+.lista-artigos span {
+    color: var(--azul);
+    font-weight: 700;
+}
+
+.lista-artigos h3 {
+    margin-block: 0.5rem;
+    font-size: 1.2rem;
+}
+
+.lista-artigos p {
+    margin-bottom: 1.25rem;
+    flex-grow: 1;
+}
+
+.lista-artigos article>a {
+    padding-bottom: 1.5rem;
+    font-weight: 600;
+}
+
+/* 7. CONTATO & FORMULÁRIO */
+#contato {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 3rem;
+    align-items: start;
+    max-width: calc(var(--max) + 10%);
+    margin-inline: auto;
+}
+
+@media (max-width: 850px) {
+    #contato {
+        grid-template-columns: 1fr;
+    }
+}
+
+#contato> :is(div, aside) {
+    margin: 0;
+    max-width: 100%;
+}
+
+form fieldset,
+#contato aside {
+    padding: 2rem;
+}
+
+form fieldset {
+    margin-top: 1.5rem;
+}
+
+form legend {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: var(--navy);
+    padding-inline: 0.5rem;
+}
+
+form fieldset>div {
+    margin-top: 1.1rem;
+}
+
+form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+    color: var(--navy);
+}
+
+form :is(input:not([type="checkbox"]), select, textarea) {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--borda);
+    border-radius: var(--raio);
+    font: inherit;
+}
+
+form :is(input, select, textarea):focus {
+    outline: 2px solid var(--azul);
+    border-color: transparent;
+}
+
+form input[type="checkbox"] {
+    margin-right: 0.5rem;
+}
+
+form input[type="checkbox"]+label {
+    display: inline;
+    font-weight: 400;
+}
+
+form button {
+    margin-top: 1.5rem;
+    width: 100%;
+    padding: 0.9rem;
+    background: var(--azul);
+    color: #fff;
+    border: none;
+    border-radius: var(--raio);
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: var(--azul-escuro);
+}
+
+#contato address {
+    font-style: normal;
+    margin-block: 1rem 1.5rem;
+}
+
+#contato iframe {
+    width: 100%;
+    height: 360px;
+    border: 1px solid var(--borda);
+    border-radius: var(--raio);
+}
+
+/* 8. RODAPÉ */
+footer {
+    padding-block: 3.5rem 2rem;
+    text-align: center;
+}
+
+footer nav ul,
+.redes-sociais ul {
+    justify-content: center;
+    margin-block: 1.25rem;
+}
+
+.redes-sociais {
+    margin-block: 1.5rem;
+    padding-block: 1rem;
+    border-block: 1px solid #1e293b;
+}
+
+footer>p:last-child {
+    margin-top: 1.5rem;
+}
+
+footer>p:last-child a {
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    padding: 0.5rem 1.2rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+.container-equipe {
+  width: 100%;             /* Garante que a caixa ocupe toda a largura disponível */
+  display: flex;           /* Ativa o alinhamento flexível */
+  justify-content: center; /* Centraliza a imagem perfeitamente na horizontal */
+  padding: 20px 0;         /* Espaçamento opcional em cima e embaixo */
+}
+
+.img_equipe {
+  width: 100%;
+  max-width: 700px;        /* Se quiser que ela tenha a mesma largura dos 3 cards acima, ajuste esse valor (ex: 1100px ou 1200px) */
+  height: auto;
+  border-radius: 12px;
+  display: block;
+  object-fit: cover;
+}
+
+.equipe-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: #f8fafc;
+}
+
+/* Cabeçalho igual ao do print */
+.equipe-cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.equipe-cabecalho h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0;
+}
+
+.link-topo {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+}
+
+.link-topo:hover {
+    color: #1d4ed8;
+    text-decoration: underline;
+}
+
+/* Grade de 3 colunas */
+.equipe-grade {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.75rem;
+}
+
+/* Estrutura do Card */
+.card-equipe {
+    background-color: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-equipe:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.08);
+}
+
+.card-equipe img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+/* FUNCIONARIOS */
+.card-conteudo {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.cargo-meta {
+    font-size: 0.85rem;
+    color: #64748b;
+    margin-bottom: 0.65rem;
+    display: block;
+}
+
+.card-conteudo h4 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #2563eb;
+    margin: 0 0 0.75rem 0;
+    line-height: 1.35;
+}
+
+.card-conteudo p {
+    font-size: 0.95rem;
+    color: #475569;
+    line-height: 1.6;
+    margin: 0 0 1.5rem 0;
+    flex-grow: 1;
+}
+
+.card-link {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    align-self: flex-start;
+    transition: color 0.2s ease;
+}
+
+.card-link:hover {
+    color: #1d4ed8;
+    text-decoration: underline;
+}
+
+/* Mudança para Tablet e Celular */
+@media (max-width: 960px) {
+    .equipe-grade {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    .equipe-cabecalho {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+
+    .equipe-grade {
+        grid-template-columns: 1fr;
+    }
+}
