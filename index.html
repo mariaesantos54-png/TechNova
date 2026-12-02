@@ -1,22 +1,29 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Conheça a TechNova, seus serviços, conteúdos e canais de contato." />
-    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça a TechNova, seus serviços, conteúdos e canais de contato.">
     <title>TechNova — Tecnologia e soluções</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body id="topo">
     <a href="#conteudo">Pular para o conteúdo principal</a>
 
     <!-- CABEÇALHO -->
     <header id="inicio">
-        <a href="#inicio" aria-label="TechNova — início"> TechNova </a>
+        <a href="#topo" aria-label="TechNova - Página inicial">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://w3.org" aria-hidden="true">
+                <rect width="32" height="32" rx="8" fill="#3a8ebe" />
+                <path d="M9 11H23M16 11V22M20 15L24 19L20 23" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+            </svg>
+            TechNova
+        </a>
 
-        <nav aria-label="Navegação principal">
+        <nav aria-label="Menu principal">
             <ul>
                 <li><a href="#inicio">Início</a></li>
                 <li><a href="#sobre">Sobre</a></li>
@@ -28,325 +35,376 @@
     </header>
 
     <main id="conteudo">
-        <!-- HERO -->
+        <!-- 1. HERO -->
         <section class="hero" aria-labelledby="titulo-principal">
             <div>
-                <h1 id="titulo-principal">
-                    Tecnologia para transformar ideias em possibilidades.
-                </h1>
-
-                <p>
-                    Aceleramos a transformação digital de startups e empresas com
-                    arquiteturas em nuvem escaláveis, inteligência artificial
-                    corporativa e segurança cibernética de ponta.
-                </p>
-
+                <h1 id="titulo-principal">Tecnologia para transformar ideias em possibilidades.</h1>
+                <p>Aceleramos a transformação digital de startups e empresas com arquiteturas em nuvem escaláveis,
+                    inteligência artificial corporativa e segurança cibernética de ponta.</p>
                 <a href="#servicos">Conheça os serviços</a>
                 <a href="#sobre">Sobre a TechNova</a>
             </div>
 
-            <!-- Imagem decorativa. -->
-
-            <div class="carrossel">
+            <div class="carrossel" aria-label="Destaques de soluções TechNova">
                 <div class="slides">
-                    <img src="/Imagens/funcionarios.jpeg" alt="Slide 1" />
-                    <img src="Imagens/ambiente_de_trabalho.jpeg" alt="Slide 2" />
-                    <img src="Imagens/logo_technova.jpeg" alt="Slide 3" />
+                    <figure class="slide-item">
+                        <img src="Imagens/funcionarios.jpeg" alt="Equipe de especialistas TechNova colaborando em projetos"
+                            width="700" height="380">
+                        <figcaption>Engenharia de Software e Arquitetura Cloud sob medida</figcaption>
+                    </figure>
+                    <figure class="slide-item">
+                        <img src="Imagens/ambiente_de_trabalho.jpeg" alt="Ambiente moderno de inovação da TechNova"
+                            width="700" height="380">
+                        <figcaption>Inteligência Artificial aplicada para acelerar decisões</figcaption>
+                    </figure>
+                    <figure class="slide-item">
+                        <img src="Imagens/logo_technova.jpeg" alt="Identidade visual TechNova Solutions" width="700"
+                            height="380">
+                        <figcaption>Cibersegurança corporativa e proteção de dados (LGPD)</figcaption>
+                    </figure>
                 </div>
-                <button class="btn prev" type="button" aria-label="Anterior">
-                    &#10094;
-                </button>
-                <button class="btn next" type="button" aria-label="Próximo">
-                    &#10095;
-                </button>
+                <button class="btn prev" type="button" aria-label="Slide anterior">&#10094;</button>
+                <button class="btn next" type="button" aria-label="Próximo slide">&#10095;</button>
             </div>
-
-            <script src="script.js"></script>
         </section>
 
-        <!-- SOBRE -->
+        <!-- 2. SOBRE -->
         <section id="sobre" aria-labelledby="titulo-sobre">
-            <div>
+            <header>
                 <h2 id="titulo-sobre">Conheça a TechNova</h2>
+                <p>Fundada com o propósito de simplificar a alta tecnologia para negócios em crescimento, a
+                    <strong>TechNova Solutions</strong> conecta engenharia de software, dados e segurança para entregar
+                    resultados reais e mensuráveis.</p>
+            </header>
 
-                <p>
-                    Fundada com o propósito de simplificar a alta tecnologia para
-                    negócios em crescimento, a
-                    <strong>TechNova Solutions</strong> conecta engenharia de software,
-                    dados e segurança para entregar resultados reais e mensuráveis.
-                </p>
+            <div class="pilares">
+                <div>
+                    <h3>Missão</h3>
+                    <p>Impulsionar empresas por meio de soluções tecnológicas seguras, escaláveis e orientadas por
+                        dados.</p>
+                </div>
+                <div>
+                    <h3>Visão</h3>
+                    <p>Ser referência nacional em inovação digital, inteligência artificial aplicada e infraestrutura
+                        resiliente.</p>
+                </div>
+                <div>
+                    <h3>Valores</h3>
+                    <p>Transparência técnica, inovação contínua, foco no cliente e compromisso absoluto com a segurança
+                        da informação.</p>
+                </div>
+            </div>
 
-                <div class="pilares">
-                    <div>
-                        <h3>Missão</h3>
-                        <p>
-                            Impulsionar empresas por meio de soluções tecnológicas seguras,
-                            escaláveis e orientadas por dados.
-                        </p>
-                    </div>
-                    <div>
-                        <h3>Visão</h3>
-                        <p>
-                            Ser referência nacional em inovação digital, inteligência
-                            artificial aplicada e infraestrutura resiliente.
-                        </p>
-                    </div>
-                    <div>
-                        <h3>Valores</h3>
-                        <p>
-                            Transparência técnica, inovação contínua, foco no cliente e
-                            compromisso absoluto com a segurança da informação.
-                        </p>
-                    </div>
+            <div class="container-equipe">
+                <img class="img_equipe" src="Imagens/equipe_technova.jpg"
+                    alt="Time completo da TechNova Solutions reunido no escritório" width="700" height="420">
+            </div>
+
+            <div class="equipe-container">
+                <div class="equipe-cabecalho">
+                    <h3>Nossa Equipe de Especialistas</h3>
+                    <a href="#contato" class="link-topo">Fale com nosso time</a>
+                </div>
+
+                <div class="equipe-grade">
+                    <article class="card-equipe">
+                        <img src="Imagens/camila.jpeg" alt="Retrato de Camila Nogueira, Arquiteta de Soluções Cloud"
+                            width="380" height="220">
+                        <div class="card-conteudo">
+                            <span class="cargo-meta">Cloud Computing · Arquitetura</span>
+                            <h4>Camila Nogueira</h4>
+                            <p>Especialista em infraestruturas escaláveis e migração segura para a nuvem, com foco em
+                                alta disponibilidade.</p>
+                        </div>
+                    </article>
+
+                    <article class="card-equipe">
+                        <img src="Imagens/rafael.jpg" alt="Retrato de Rafael Teixeira, Líder de Inteligência Artificial"
+                            width="380" height="220">
+                        <div class="card-conteudo">
+                            <span class="cargo-meta">Inteligência Artificial · Dados</span>
+                            <h4>Rafael Teixeira</h4>
+                            <p>Engenheiro de Machine Learning dedicado a modelos preditivos e automação inteligente para
+                                acelerar negócios.</p>
+                        </div>
+                    </article>
+
+                    <article class="card-equipe">
+                        <img src="Imagens/julia.jpg" alt="Retrato de Juliana Vasconcelos, Especialista em Cibersegurança"
+                            width="380" height="220">
+                        <div class="card-conteudo">
+                            <span class="cargo-meta">Cibersegurança · Zero Trust</span>
+                            <h4>Juliana Vasconcelos</h4>
+                            <p>Consultora sênior em proteção de dados corporativos, prevenção de ameaças e adequação à
+                                LGPD.</p>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
-        <div class="container-equipe">
-            <img src="/Imagens/equipe_technova.jpg" alt="Equipe" class="img_equipe" />
-        </div>
 
-        <!-- Funcionarios -->
-
-        <div class="equipe-container">
-            <div class="equipe-cabecalho">
-                <h3>Nossa Equipe de Especialistas</h3>
-                <a href="equipe.html" class="">Fale com nosso time</a>
-            </div>
-
-            <div class="equipe-grade">
-                <!-- Especialista 1 -->
-                <article class="card-equipe">
-                    <img src="/Imagens/camila.jpeg" alt="Retrato de Camila Nogueira, Arquiteta de Soluções Cloud" width="400"
-                        height="220" loading="lazy">
-                    <div class="card-conteudo">
-                        <span class="cargo-meta">Cloud Computing · Arquitetura</span>
-                        <h4>Camila Nogueira</h4>
-                        <p>Especialista em infraestruturas escaláveis e migração segura para a nuvem, com foco em alta
-                            disponibilidade.</p>
-
-                    </div>
-                </article>
-
-                <!-- Especialista 2 -->
-                <article class="card-equipe">
-                    <img src="/Imagens/rafael.jpg" alt="Retrato de Rafael Teixeira, Líder de Inteligência Artificial" width="400"
-                        height="220" loading="lazy">
-                    <div class="card-conteudo">
-                        <span class="cargo-meta">Inteligência Artificial · Dados</span>
-                        <h4>Rafael Teixeira</h4>
-                        <p>Engenheiro de Machine Learning dedicado a modelos preditivos e automação inteligente para
-                            acelerar negócios.</p>
-                    </div>
-                </article>
-
-
-                <!-- Especialista 3 -->
-                <article class="card-equipe">
-                    <img src="/Imagens/julia.jpg" alt="Retrato de Juliana Vasconcelos, Especialista em Cibersegurança"
-                        width="400" height="220" loading="lazy">
-                    <div class="card-conteudo">
-                        <span class="cargo-meta">Cibersegurança · Zero Trust</span>
-                        <h4>Juliana Vasconcelos</h4>
-                        <p>Consultora sênior em proteção de dados corporativos, prevenção de ameaças e adequação à LGPD.
-                        </p>
-                    </div>
-                </article>
-            </div>
-        </div>
-
-        <!-- SERVIÇOS -->
+        <!-- 3. SERVIÇOS E TABELA COMPARATIVA -->
         <section id="servicos" aria-labelledby="titulo-servicos">
             <header>
                 <h2 id="titulo-servicos">Soluções para o seu próximo passo</h2>
-
-                <p>
-                    Conheça as soluções tecnológicas que desenvolvemos sob medida para
-                    escalar e proteger a sua operação.
+                <p>Conheça as soluções tecnológicas que desenvolvemos sob medida para escalar e proteger a sua operação.
                 </p>
             </header>
 
             <div class="lista-servicos">
                 <article>
-                    <h3>Infraestrutura Cloud Escalável</h3>
-
-                    <p>
-                        Arquitetura em nuvem sob medida para startups e empresas em
-                        crescimento, garantindo alta disponibilidade e redução de custos
-                        operacionais.
-                    </p>
+                    <div>
+                        <svg class="icone-servico" width="36" height="36" viewBox="0 0 24 24" fill="none"
+                            stroke="#3a8ebe" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" />
+                        </svg>
+                        <h3>Infraestrutura Cloud Escalável</h3>
+                        <p>Arquitetura em nuvem sob medida para startups e empresas em crescimento, garantindo alta
+                            disponibilidade e redução de custos operacionais.</p>
+                    </div>
+                    <a href="#contato">Solicitar diagnóstico &rarr;</a>
                 </article>
 
                 <article>
-                    <h3>Inteligência Artificial Corporativa</h3>
-
-                    <p>
-                        Modelos preditivos e automação inteligente para equipes de
-                        negócios e dados, acelerando análises e decisões estratégicas no
-                        dia a dia.
-                    </p>
+                    <div>
+                        <svg class="icone-servico" width="36" height="36" viewBox="0 0 24 24" fill="none"
+                            stroke="#3a8ebe" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <rect x="4" y="4" width="16" height="16" rx="2" />
+                            <rect x="9" y="9" width="6" height="6" />
+                            <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3" />
+                        </svg>
+                        <h3>Inteligência Artificial Corporativa</h3>
+                        <p>Modelos preditivos e automação inteligente para equipes de negócios e dados, acelerando
+                            análises e decisões estratégicas no dia a dia.</p>
+                    </div>
+                    <a href="#contato">Agendar demonstração &rarr;</a>
                 </article>
 
                 <article>
-                    <h3>Cibersegurança & Zero Trust</h3>
-
-                    <p>
-                        Proteção contínua de dados e aplicações para empresas digitais,
-                        assegurando blindagem contra ameaças e conformidade com a LGPD.
-                    </p>
+                    <div>
+                        <svg class="icone-servico" width="36" height="36" viewBox="0 0 24 24" fill="none"
+                            stroke="#3a8ebe" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                            <path d="m9 12 2 2 4-4" />
+                        </svg>
+                        <h3>Cibersegurança &amp; Zero Trust</h3>
+                        <p>Proteção contínua de dados e aplicações para empresas digitais, assegurando blindagem contra
+                            ameaças e conformidade com a LGPD.</p>
+                    </div>
+                    <a href="#contato">Avaliar segurança &rarr;</a>
                 </article>
             </div>
+
+            <table>
+                <caption>Comparativo de Planos e Níveis de Atendimento TechNova</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Categoria</th>
+                        <th scope="col">Recurso / Entregável</th>
+                        <th scope="col">Startup</th>
+                        <th scope="col">Business</th>
+                        <!-- Tabela Comparativa de Planos -->
+                        <table>
+                            <caption>Comparativo de Planos e Níveis de Atendimento TechNova</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Categoria</th>
+                                    <th scope="col">Recurso / Entregável</th>
+                                    <th scope="col">Startup</th>
+                                    <th scope="col">Business</th>
+                                    <th scope="col">Enterprise</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row" rowspan="2">Infraestrutura Cloud</th>
+                                    <td>Monitoramento e Alta Disponibilidade</td>
+                                    <td>99,5% SLA</td>
+                                    <td>99,9% SLA</td>
+                                    <td>99,99% SLA</td>
+                                </tr>
+                                <tr>
+                                    <td>Backup Automatizado e Disaster Recovery</td>
+                                    <td>Diário</td>
+                                    <td>A cada 6 horas</td>
+                                    <td>Tempo real</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Dados &amp; IA</th>
+                                    <td>Modelos Preditivos e Automação</td>
+                                    <td>—</td>
+                                    <td>Até 3 fluxos</td>
+                                    <td>Ilimitado</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Segurança</th>
+                                    <td>Auditoria Zero Trust &amp; Adequação LGPD</td>
+                                    <td>Relatório inicial</td>
+                                    <td>Trimestral</td>
+                                    <td>Contínua 24/7</td>
+                                </tr>
+                            </tbody>
+                            <tfoot>
+                                <tr>
+                                    <th scope="row" colspan="2">Investimento Mensal Estimado</th>
+                                    <td>R$ 2.490/mês</td>
+                                    <td>R$ 5.890/mês</td>
+                                    <td>Sob consulta</td>
+                                </tr>
+                            </tfoot>
+                        </table>
         </section>
 
-        <!-- BLOG -->
+        <!-- 4. BLOG -->
         <section id="blog" aria-labelledby="titulo-blog">
             <header>
                 <h2 id="titulo-blog">Conteúdo para conectar ideias</h2>
-                <a href="blog.html">Ver todos os artigos</a>
+                <a href="#blog">Ver todos os artigos</a>
             </header>
+
+            <div class="filtros-blog">
+                <label for="busca-blog" class="sr-only">Pesquisar artigos</label>
+                <input type="search" id="busca-blog" placeholder="Pesquisar artigos...">
+                <nav aria-label="Categorias do blog">
+                    <ul>
+                        <li><a href="#blog">Todos</a></li>
+                        <li><a href="#blog">Inteligência Artificial</a></li>
+                        <li><a href="#blog">Cloud Computing</a></li>
+                        <li><a href="#blog">Cibersegurança</a></li>
+                    </ul>
+                </nav>
+            </div>
 
             <div class="lista-artigos">
                 <article>
-                    <img src="/Imagens/artigo1.jpeg" alt="" width="400" height="136" loading="lazy" />
-
-                    <p>Inteligência Artificial · 20 Nov 2026</p>
-
-                    <h3>
-                        <a>
-                            Como a IA Generativa está acelerando decisões em startups
-                            brasileiras
-                        </a>
-                    </h3>
-
-                    <p>
-                        Descubra como modelos inteligentes automatizam análises complexas,
-                        reduzem custos operacionais e criam vantagem competitiva no dia a
-                        dia.
-                    </p>
-
-                    <a href="https://startupi.com.br/ia-generativa-startups-revolucao-pequenas-empresas/">
-                        Ler artigo em destaque
-                    </a>
+                    <div class="artigo-thumb">
+                        <img src="Imagens/artigo1.jpeg"
+                            alt="Ilustração sobre Inteligência Artificial Generativa nos negócios" width="360"
+                            height="170">
+                        <span class="badge-categoria">Inteligência Artificial</span>
+                    </div>
+                    <div class="artigo-meta">
+                        <time datetime="2026-11-20">20 Nov 2026</time>
+                    </div>
+                    <h3>Como a IA Generativa está acelerando decisões em startups brasileiras</h3>
+                    <p>Descubra como modelos inteligentes automatizam análises complexas, reduzem custos operacionais e
+                        criam vantagem competitiva no dia a dia.</p>
+                    <a href="#blog">Ler artigo em destaque</a>
                 </article>
 
                 <article>
-                    <img src="/Imagens/artigo2.jpeg" alt="" width="400" height="136" loading="lazy" />
-
-                    <p>Cloud Computing · 14 Nov 2026</p>
-
-                    <h3>
-                        <a>
-                            Migração para a Nuvem: 5 passos para escalar com segurança e
-                            economia
-                        </a>
-                    </h3>
-
-                    <p>
-                        Entenda como estruturar uma arquitetura em nuvem resiliente,
-                        evitar desperdícios de recursos e preparar sua operação para picos
-                        de acesso.
-                    </p>
-
-                    <a
-                        href="https://uds.com.br/mkt/webinar-migracao-servidor-aws/?utm_source=google&utm_medium=cpc&utm_campaign=webinar_migracao_aws&utm_content=webinar_servidor_fisico&utm_term=migra%C3%A7%C3%A3o%20servidor&utm_creative_format=831865939567&gad_source=1&gad_campaignid=24469087611&gbraid=0AAAAApU_9Nm2TvLIX6_cnAjeYACjI3-lb&gclid=CjwKCAiAq5rYBhB-EiwAhj1RdtSdAyeNJZzrKR2Z2Xnvn1UJjoilzKfjwLlb8TFti4RHaoLy4wPrmhoCSSoQAvD_BwE">
-                        Ler segundo artigo
-                    </a>
+                    <div class="artigo-thumb">
+                        <img src="Imagens/artigo2.jpeg" alt="Representação visual de servidores e arquitetura em nuvem"
+                            width="360" height="170">
+                        <span class="badge-categoria">Cloud Computing</span>
+                    </div>
+                    <div class="artigo-meta">
+                        <time datetime="2026-11-14">14 Nov 2026</time>
+                    </div>
+                    <h3>Migração para a Nuvem: 5 passos para escalar com segurança e economia</h3>
+                    <p>Entenda como estruturar uma arquitetura em nuvem resiliente, evitar desperdícios de recursos e
+                        preparar sua operação para picos de acesso.</p>
+                    <a href="#blog">Ler segundo artigo</a>
                 </article>
 
                 <article>
-                    <img src="/Imagens/artigo3.jpeg" alt="" width="400" height="136" loading="lazy" />
-
-                    <p>Cibersegurança · 08 Nov 2026</p>
-
-                    <h3>
-                        <a>
-                            Arquitetura Zero Trust: protegendo dados corporativos contra
-                            ameaças reais
-                        </a>
-                    </h3>
-
-                    <p>
-                        Saiba por que a validação contínua de acessos se tornou essencial
-                        para evitar vazamentos e garantir conformidade com a LGPD.
-                    </p>
-
-                    <a
-                        href="https://www.ibm.com/br-pt/services/data-security?utm_content=SRCWW&p1=Search&p4=1055891381898&p5=p&p9=190544672118&gclsrc=aw.ds&gad_source=1&gad_campaignid=21980439765&gbraid=0AAAAAD-_QsQq8gz-7UhONccGNxi2wH6Kh&gclid=CjwKCAiAq5rYBhB-EiwAhj1Rdl_Sj8J27eTdTJt-vD-_Ll2l8aJZ2wkm4Tj2UFHiswUv3ab7X5QtlBoC9Q8QAvD_BwE">
-                        Ler terceiro artigo
-                    </a>
+                    <div class="artigo-thumb">
+                        <img src="Imagens/artigo3.jpeg"
+                            alt="Cadeado digital simbolizando arquitetura Zero Trust e cibersegurança" width="360"
+                            height="170">
+                        <span class="badge-categoria">Cibersegurança</span>
+                    </div>
+                    <div class="artigo-meta">
+                        <time datetime="2026-11-08">08 Nov 2026</time>
+                    </div>
+                    <h3>Arquitetura Zero Trust: protegendo dados corporativos contra ameaças reais</h3>
+                    <p>Saiba por que a validação contínua de acessos se tornou essencial para evitar vazamentos e
+                        garantir conformidade com a LGPD.</p>
+                    <a href="#blog">Ler terceiro artigo</a>
                 </article>
             </div>
         </section>
 
-        <!-- CONTATO -->
+        <!-- 5. CONTATO -->
         <section id="contato" aria-labelledby="titulo-contato">
             <div>
                 <h2 id="titulo-contato">Vamos conversar sobre sua ideia?</h2>
-
                 <p>Entre em contato para tirar dúvidas ou solicitar informações.</p>
 
-                <h3>Canais de atendimento</h3>
+                <form action="#" method="post">
+                    <fieldset>
+                        <legend>Envie sua mensagem</legend>
 
-                <p>• Telefone / WhatsApp: (11) 99482-7310</p>
+                        <div>
+                            <label for="nome">Nome *</label>
+                            <input type="text" id="nome" name="nome" required placeholder="Seu nome completo">
+                        </div>
 
-                <p>• Instagram: @technovasolutions</p>
+                        <div>
+                            <label for="email">E-mail *</label>
+                            <input type="email" id="email" name="email" required placeholder="voce@empresa.com.br">
+                        </div>
 
-                <address>
-                    <p>TechNova Solutions - Hub de Inovação</p>
-                    <p>Av. Paulista, 1000 — Bela Vista, São Paulo - SP</p>
-                </address>
+                        <div>
+                            <label for="telefone">Telefone / WhatsApp</label>
+                            <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999">
+                        </div>
 
-                <iframe title="Mapa de localização da TechNova Solutions em São Paulo"
-                    src="https://www.google.com/maps?q=Avenida+Paulista,+1000,+S%C3%A3o+Paulo+-+SP&hl=pt-BR&z=15&output=embed"
-                    width="600" height="360" allowfullscreen="" loading="lazy"
-                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        <div>
+                            <label for="assunto">Assunto *</label>
+                            <select id="assunto" name="assunto" required>
+                                <option value="">Selecione uma opção...</option>
+                                <option value="cloud">Infraestrutura Cloud Escalável</option>
+                                <option value="ia">Inteligência Artificial Corporativa</option>
+                                <option value="seguranca">Cibersegurança &amp; Zero Trust</option>
+                                <option value="outro">Outros assuntos</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="mensagem">Mensagem *</label>
+                            <textarea id="mensagem" name="mensagem" rows="4" required
+                                placeholder="Conte brevemente sobre o seu desafio ou projeto..."></textarea>
+                        </div>
+
+                        <div>
+                            <input type="checkbox" id="privacidade" name="privacidade" required>
+                            <label for="privacidade">Li e concordo com a <a href="#privacidade">Política de
+                                    Privacidade</a> para tratamento dos meus dados. *</label>
+                        </div>
+
+                        <button type="submit">Enviar mensagem</button>
+                    </fieldset>
+                </form>
             </div>
 
-            <!-- Esta rota precisa ser implementada para receber mensagens. -->
-            <form action="/enviar-contato" method="post">
-                <fieldset>
-                    <legend>Envie sua mensagem</legend>
+            <aside>
+                <h3>Canais de atendimento</h3>
+                <ul>
+                    <li>Telefone / WhatsApp: <a href="tel:+5511994827310">(11) 99482-7310</a></li>
+                    <li>Instagram: <a href="https://instagram.com" target="_blank"
+                            rel="noopener noreferrer">@technovasolutions</a></li>
+                </ul>
 
-                    <div>
-                        <label for="nome">Nome *</label>
+                <address>
+                    <strong>TechNova Solutions - Hub de Inovação</strong><br>
+                    Av. Paulista, 1000 — Bela Vista, São Paulo - SP
+                </address>
 
-                        <input type="text" id="nome" name="nome" placeholder="Como você se chama?" autocomplete="name"
-                            maxlength="100" required />
-                    </div>
-
-                    <div>
-                        <label for="email">E-mail *</label>
-
-                        <input type="email" id="email" name="email" placeholder="email@exemplo.com" autocomplete="email"
-                            maxlength="254" required />
-                    </div>
-
-                    <div>
-                        <label for="mensagem">Mensagem *</label>
-
-                        <textarea id="mensagem" name="mensagem" rows="6" maxlength="3000"
-                            placeholder="Conte um pouco sobre sua necessidade" required></textarea>
-                    </div>
-
-                    <div>
-                        <p>
-                            Consulte nossa
-                            <a href="privacidade.html">Política de Privacidade</a>
-                            para saber como seus dados serão tratados.
-                        </p>
-                    </div>
-
-                    <button type="submit">Enviar mensagem</button>
-                </fieldset>
-            </form>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d9170.04428401367!2d-49.34955635609015!3d-21.74105924638144!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94bef75d72ee5697%3A0xf51a4b49284e149f!2sAuto%20El%C3%A9trica%20e%20Ar%20Condicionado%20Crivelaro!5e0!3m2!1spt-BR!2sbr!4v1796236179984!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </aside>
         </section>
     </main>
 
-    <!-- RODAPÉ -->
+    <!-- 6. RODAPÉ -->
     <footer>
-        <a href="#inicio">TechNova</a>
+        <a href="#topo">TechNova</a>
         <p>Portal institucional</p>
 
-        <nav aria-label="Navegação do rodapé">
+        <nav aria-label="Links do rodapé">
             <ul>
                 <li><a href="#inicio">Início</a></li>
                 <li><a href="#sobre">Sobre</a></li>
@@ -356,36 +414,41 @@
             </ul>
         </nav>
 
-        <p>
-            <small>© TechNova. Todos os direitos reservados.</small>
-        </p>
+        <div class="redes-sociais">
+            <ul>
+                <li>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"
+                        aria-label="LinkedIn da TechNova">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                        </svg>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer"
+                        aria-label="GitHub da TechNova">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5c.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34c-.46-1.16-1.11-1.47-1.11-1.47c-.91-.62.07-.6.07-.6c1 .07 1.53 1.03 1.53 1.03c.87 1.52 2.34 1.07 2.91.83c.09-.65.35-1.09.63-1.34c-2.22-.25-4.55-1.11-4.55-4.92c0-1.11.38-2 1.03-2.71c-.1-.25-.45-1.29.1-2.64c0 0 .84-.27 2.75 1.02c.79-.22 1.65-.33 2.5-.33c.85 0 1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02c.55 1.35.2 2.39.1 2.64c.65.71 1.03 1.6 1.03 2.71c0 3.82-2.34 4.66-4.57 4.91c.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z" />
+                        </svg>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
+                        aria-label="Instagram da TechNova">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8A1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5a5 5 0 0 1-5 5a5 5 0 0 1-5-5a5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3a3 3 0 0 0 3 3a3 3 0 0 0 3-3a3 3 0 0 0-3-3Z" />
+                        </svg>
+                    </a>
+                </li>
+            </ul>
+        </div>
 
-        <a href="privacidade.html">Política de Privacidade</a>
+        <p>&copy; TechNova. Todos os direitos reservados. | <a href="#privacidade">Política de Privacidade</a></p>
+        <p><a href="#topo">&uarr; Voltar ao Topo</a></p>
     </footer>
-
-    <!-- Carrosel -->
-    <script>
-        const slides = document.querySelector(".slides");
-        const imagens = document.querySelectorAll(".slides img");
-        const prevBtn = document.querySelector(".prev");
-        const nextBtn = document.querySelector(".next");
-
-        let index = 0;
-
-        function atualizarCarrossel() {
-            slides.style.transform = `translateX(-${index * 100}%)`;
-        }
-
-        nextBtn.addEventListener("click", () => {
-            index = (index + 1) % imagens.length;
-            atualizarCarrossel();
-        });
-
-        prevBtn.addEventListener("click", () => {
-            index = (index - 1 + imagens.length) % imagens.length;
-            atualizarCarrossel();
-        });
-    </script>
 </body>
 
 </html>
